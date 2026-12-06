@@ -1,0 +1,4 @@
+=== SCENARIO stuck_no_progress ===
+RESULT: NoProgressError: 连续 4 次观察无变化（'处理中'），在第 4 步中断
+STATS: steps=4 tokens_total=110 (in=78, out=32)
+EXPECTATION: PASS

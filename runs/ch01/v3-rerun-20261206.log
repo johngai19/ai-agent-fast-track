@@ -1,0 +1,16 @@
+=== SCENARIO normal ===
+RESULT: 订票完成：订单号 ORD-0001，行程已发邮箱
+STATS: steps=4 tokens_total=251 (in=215, out=36)
+EXPECTATION: PASS
+=== SCENARIO soldout ===
+RESULT: 订票完成：订单号 ORD-0001，行程已发邮箱
+STATS: steps=5 tokens_total=337 (in=293, out=44)
+EXPECTATION: PASS
+=== SCENARIO stuck_timeout ===
+RESULT: RuntimeError: 超过最大步数 8 仍未完成
+STATS: steps=8 tokens_total=268 (in=204, out=64)
+EXPECTATION: PASS
+=== SCENARIO stuck_no_progress ===
+RESULT: NoProgressError: 连续 4 次观察无变化（'处理中'），在第 4 步中断
+STATS: steps=4 tokens_total=110 (in=78, out=32)
+EXPECTATION: PASS

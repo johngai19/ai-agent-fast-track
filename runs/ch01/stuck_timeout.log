@@ -1,0 +1,4 @@
+=== SCENARIO stuck_timeout ===
+RESULT: RuntimeError: 超过最大步数 8 仍未完成
+STATS: steps=8 tokens_total=268 (in=204, out=64)
+EXPECTATION: PASS

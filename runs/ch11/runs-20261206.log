@@ -1,0 +1,12 @@
+第 11 章运行记录（2026-12-06，mcp 2.3.0，openai-agents 0.26.2，pydantic-ai 2.77.0）
+- client_raw.py PASS：stdio 连接自写 Server，发现工具 search_corpus/read_doc、
+  资源 corpus://catalog、提示 brief，call_tool 返回 D3 文档
+- client_http.py PASS：Server 以 streamable-http 运行于 127.0.0.1:8765，客户端发现工具并读 D2
+- client_openai_agents.py 云端 PASS（deepseek/deepseek-chat-v3.1）：经 MCP 工具作答并标注 D3
+- client_pydantic_ai.py 云端 PASS（同上模型）：经 MCPToolset 作答并标注 D3
+- client_openai_agents.py 本地 PASS（LFM3-1.7B，本地 GPU 机器）：经 MCP 工具作答正确
+- client_pydantic_ai.py 本地 PASS（LFM3-1.7B，本地 GPU 机器）：经 MCP 工具作答正确
+API 口径：mcp 2.x 中 FastMCP 更名为 MCPServer（mcp.server.mcpserver）；
+Tool.inputSchema 更名为 input_schema；streamable_http_client 返回两元组；
+Pydantic AI 2.x 移除 MCPServerStdio，改用 MCPToolset + StdioTransport
+- client_raw.py 扩展 PASS：资源模板 corpus://doc/{doc_id} 发现与读取 D3 成功

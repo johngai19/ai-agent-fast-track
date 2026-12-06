@@ -1,0 +1,4 @@
+=== SCENARIO normal ===
+RESULT: 订票完成：订单号 ORD-0001，行程已发邮箱
+STATS: steps=4 tokens_total=251 (in=215, out=36)
+EXPECTATION: PASS

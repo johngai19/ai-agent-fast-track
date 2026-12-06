@@ -1,0 +1,17 @@
+第 10 章运行记录（2026-12-06，openai-agents 0.26.2，Python 3.12.3）
+云端 OpenRouter deepseek/deepseek-chat-v3.1（本地网络出口）：
+- basic_agent.py PASS：结构化 Brief 输出，要点与来源编号 D1/D2 齐全
+- handoffs_demo.py PASS：课题一移交检索专家、课题二移交核查专家，核查专家依据 D4 纠正错误说法
+  注：Agent 中文名会使移交工具名非法且冲突，须用 handoff(tool_name_override=...) 指定英文工具名
+- guardrails_demo.py PASS：正常课题通过且来源齐全；越界课题触发 InputGuardrailTripwireTriggered
+- sessions_demo.py PASS：SQLiteSession 两轮对话，第二轮正确承接第一轮；会话条目 14
+- tracing_demo.py PASS：本地 TracingProcessor 写入 trace.jsonl 24 条记录
+- sandbox_demo.py PASS：SandboxAgent + UnixLocalSandboxClient + Manifest(LocalFile)，
+  模型经 Responses 接口调用沙箱工具读 notes.txt 并逐行给出主题
+  注：沙箱工具为托管工具，ChatCompletions 模型会抛 UserError，必须用 OpenAIResponsesModel
+- openai/gpt-4o-mini 在本出口回 403（区域不可用），故云端示例模型用 deepseek/deepseek-chat-v3.1
+本地 LFM3-1.7B（本地 GPU 机器 Ollama 0.40.21，RTX 2060，经本地转发接入）：
+- sessions_demo.py PASS：两轮承接正确，会话条目 12
+- basic_agent.py 边界形态：模型未调用工具直接作答，Brief 的 key_points 与 source_ids 为空
+TS 核对（@openai/agents 0.23.1）：ts-check/sandbox_check.ts 以 tsc --skipLibCheck 类型检查通过
+- triage_desk.py PASS：护栏+分诊移交+SQLiteSession 两轮+trace 分组组合运行，第二轮核查正确推翻错误说法

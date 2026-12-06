@@ -1,0 +1,10 @@
+=== ch15-eval
+E01: result=True trajectory=True validate=True -> PASS
+E02: result=True trajectory=True validate=True -> PASS
+E03: result=True trajectory=True validate=True -> PASS
+E04: result=True trajectory=True validate=True -> PASS
+E05: result=True trajectory=True validate=True -> PASS
+E06: result=True trajectory=True validate=True -> PASS
+通过 6/6
+PASS eval_demo
+exit=0

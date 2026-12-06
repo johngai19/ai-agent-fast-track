@@ -1,0 +1,3 @@
+env: MODEL_BASE_URL=http://127.0.0.1:11435/v1 MODEL_NAME=lfm3:1.7b ollama=0.40.19 (CPU baseline)
+briefing: LangGraph 每节点保存状态快照；SqliteSaver 用 SQLite 记录并重启可靠 thread_id；interrupt() 可在节点暂停执行，等待人工决定后继续。
+PASS llm_node

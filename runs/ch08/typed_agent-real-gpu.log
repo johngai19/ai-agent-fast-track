@@ -1,0 +1,5 @@
+env: MODEL_BASE_URL=<本地 GPU 机器 Ollama 0.40.21 via local tunnel> MODEL_NAME=lfm3:1.7b GPU=RTX 2060 pydantic-ai==2.77.0
+output: topic='pydantic-ai' points=['检查点在节点后保存快照', 'interrupt() 暂停等待人工决定'] sources=['检查点', '人审']
+PASS typed_agent (FunctionModel)
+real output: topic='检查点与人审' points=['检查点（Checkpoint）：在每个节点执行后保存状态快照，凭 thread_id 恢复。', '人审（Human Review/Interrupt）：interrupt() 在节点内暂停执行，恢复时传入人工决定。'] sources=['检查点：检查点在每个节点执行后保存状态快照，凭 thread_id 恢复。', '人审：interrupt() 在节点内暂停执行，恢复时传入人工决定。']
+PASS typed_agent (real model)

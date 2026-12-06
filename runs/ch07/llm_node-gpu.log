@@ -1,0 +1,3 @@
+env: MODEL_BASE_URL=<本地 GPU 机器 Ollama 0.40.21 via local tunnel> MODEL_NAME=lfm3:1.7b GPU=RTX 2060
+briefing: LangGraph 检查点每节点保存状态快照；SqliteSaver 写入 SQLite，重启用 thread_id 恢复；interrupt() 在节点内暂停执行，待人工决定后恢复。
+PASS llm_node

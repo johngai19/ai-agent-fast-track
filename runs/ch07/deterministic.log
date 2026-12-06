@@ -1,0 +1,20 @@
+env: langgraph==1.2.25 langgraph-checkpoint-sqlite==3.1.3 python=3.12.3
+== ch07/research_graph.py
+rounds: 2 coverage: 1.0
+sources: ['d1', 'd2', 'd3', 'd4', 'd5']
+PASS research_graph
+== ch07/human_review.py
+interrupt payload: {'action': 'review', 'draft': 'langgraph 简报草稿 v1'}
+second interrupt: {'action': 'review', 'draft': 'langgraph 简报草稿 v2（已按意见修改：补上检查点一节）'}
+published: langgraph 简报草稿 v2（已按意见修改：补上检查点一节）
+PASS human_review
+== ch07/supervisor_multi.py
+summary: 资料已核实：查检查点实现；成稿段落：写发布说明；资料已核实：查人审恢复方式
+PASS supervisor_multi
+== ch07/checkpoint_resume start
+paused_at: ('report',) notes: ['已收集 langgraph 的资料条目 3 条', '已完成交叉核对，结论 2 条']
+PASS phase=start (checkpoint saved, process exits now)
+== ch07/checkpoint_resume resume (new process)
+resumed_from: ('report',) notes_in_state: ['已收集 langgraph 的资料条目 3 条', '已完成交叉核对，结论 2 条']
+report: 已收集 langgraph 的资料条目 3 条 | 已完成交叉核对，结论 2 条
+PASS phase=resume (finished from checkpoint in a new process)

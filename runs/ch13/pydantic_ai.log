@@ -1,0 +1,4 @@
+=== ch13-pydantic
+{'topic': '护栏的功能与作用', 'points': ['护栏是在Agent运行前后执行的检查程序，分为输入护栏和输出护栏两种形态，输入护栏负责在模型处理用户输入前拦截越界请求与敏感信息，输出护栏负责在产出交付前核对格式、引用与合规要求', '护栏触发后通常以异常形式中断本次运行，由调用方决定提示用户还是转人工处理'], 'sources': ['D3']}
+PASS check: topic=护栏的功能与作用 points=2 sources=['D3'] tool_calls=2
+PASS pydantic_ai_impl

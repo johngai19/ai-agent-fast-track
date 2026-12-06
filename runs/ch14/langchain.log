@@ -1,0 +1,4 @@
+=== ch14-langchain
+{'topic': '护栏的功能与作用', 'points': ['护栏是在Agent运行前后执行的检查程序，分为输入护栏和输出护栏两种类型', '输入护栏负责拦截越界请求与敏感信息，输出护栏负责核对格式、引用与合规要求'], 'sources': ['D3']}
+PASS check: topic=护栏的功能与作用 points=2 sources=['D3'] tool_calls=1
+PASS langchain_impl

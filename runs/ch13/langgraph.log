@@ -1,0 +1,9 @@
+=== ch13-langgraph
+    "护栏触发后通常以异常形式中断本次运行，由调用方决定提示用户还是转人工处理。"
+  ],
+  "sources": [
+    "D3"
+  ]
+}
+PASS check: topic=护栏 points=2 sources=['D3'] tool_calls=1
+PASS langgraph_impl

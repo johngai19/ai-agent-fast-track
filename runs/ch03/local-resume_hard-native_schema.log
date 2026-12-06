@@ -1,0 +1,9 @@
+== ch03 extraction run: 2026-12-06T13:15:18+0800 ==
+BASE_URL=http://127.0.0.1:11435/v1 MODEL=lfm3:1.7b server_version=0.40.19
+DOC=resume_hard MODE=native_schema MAX_RETRIES=3
+[attempt 1] latency=10.31s finish_reason=stop usage={'prompt_tokens': 369, 'completion_tokens': 242}
+[attempt 1] validation PASS (schema + semantic)
+[summary] attempts=1 total_latency=10.31s prompt_tokens=369 completion_tokens=242
+RESULT: PASS
+DATA: {"name": "李 婉 清", "phone": "139 2741 8850", "email": "liwanqing88@163.com", "years_experience": 5, "current_title": "高级产品经理", "skills": ["Axure", "SQL", "Python 数据分析", "A/B 测试", "用户访谈"], "education": [{"school": "中山大学", "degree": "信息管理与信息系统专业", "graduation_year": 2014}], "work_history": [{"company": "深圳云启科技有限公司", "title": "高级产品经理", "start": "2021-04", "end": "2025-01"}, {"company": "广州橙子科技有限公司", "title": "产品经理", "start": "2018-07", "end": "2021-03"}]}
+EXIT_CODE=0

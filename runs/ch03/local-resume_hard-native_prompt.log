@@ -1,0 +1,15 @@
+== ch03 extraction run: 2026-12-06T13:15:29+0800 ==
+BASE_URL=http://127.0.0.1:11435/v1 MODEL=lfm3:1.7b server_version=0.40.19
+DOC=resume_hard MODE=native_prompt MAX_RETRIES=3
+[attempt 1] latency=13.61s finish_reason=stop usage={'prompt_tokens': 1050, 'completion_tokens': 244}
+[attempt 1] parse FAIL: Extra data: line 37 column 1 (char 616)
+[attempt 2] latency=10.14s finish_reason=stop usage={'prompt_tokens': 1343, 'completion_tokens': 243}
+[attempt 2] validation FAIL (schema): work_history.0.end: 'null' does not match '^\\d{4}-\\d{2}$'
+[attempt 3] latency=13.08s finish_reason=stop usage={'prompt_tokens': 2340, 'completion_tokens': 248}
+[attempt 3] parse FAIL: Extra data: line 37 column 1 (char 618)
+[attempt 4] latency=9.55s finish_reason=stop usage={'prompt_tokens': 2638, 'completion_tokens': 244}
+[attempt 4] parse FAIL: Extra data: line 37 column 1 (char 614)
+[summary] attempts=4 total_latency=46.38s prompt_tokens=7371 completion_tokens=979
+RESULT: FAIL (retries exhausted)
+LAST_ERRORS: JSON 语法错误：Extra data: line 37 column 1 (char 614)
+EXIT_CODE=0

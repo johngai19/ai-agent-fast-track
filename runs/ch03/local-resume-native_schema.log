@@ -1,0 +1,15 @@
+== ch03 extraction run: 2026-12-06T13:13:45+0800 ==
+BASE_URL=http://127.0.0.1:11435/v1 MODEL=lfm3:1.7b server_version=0.40.19
+DOC=resume MODE=native_schema MAX_RETRIES=3
+[attempt 1] latency=10.86s finish_reason=stop usage={'prompt_tokens': 406, 'completion_tokens': 249}
+[attempt 1] validation FAIL (schema): work_history.0.end: '至今' does not match '^\\d{4}-\\d{2}$' | work_history.0.start: '2022.07' does not match '^\\d{4}-\\d{2}$' | work_history.1.end: '2022.06' does not match '^\\d{4}-\\d{2}$' | work_history.1.start: '2019.03' does not match '^\\d{4}-\\d{2}$'
+[attempt 2] latency=13.97s finish_reason=stop usage={'prompt_tokens': 1495, 'completion_tokens': 245}
+[attempt 2] validation FAIL (schema): work_history.0.end: '至今' does not match '^\\d{4}-\\d{2}$'
+[attempt 3] latency=12.70s finish_reason=stop usage={'prompt_tokens': 2494, 'completion_tokens': 203}
+[attempt 3] validation FAIL (schema): work_history.0.end: '2022-07-至今' does not match '^\\d{4}-\\d{2}$'
+[attempt 4] latency=11.75s finish_reason=stop usage={'prompt_tokens': 3457, 'completion_tokens': 202}
+[attempt 4] validation FAIL (schema): work_history.0.end: '2022-07-00' does not match '^\\d{4}-\\d{2}$'
+[summary] attempts=4 total_latency=49.28s prompt_tokens=7852 completion_tokens=899
+RESULT: FAIL (retries exhausted)
+LAST_ERRORS: work_history.0.end: '2022-07-00' does not match '^\\d{4}-\\d{2}$'
+EXIT_CODE=0

@@ -1,0 +1,15 @@
+== ch03 extraction run: 2026-12-06T13:14:35+0800 ==
+BASE_URL=http://127.0.0.1:11435/v1 MODEL=lfm3:1.7b server_version=0.40.19
+DOC=invoice MODE=native_schema MAX_RETRIES=3
+[attempt 1] latency=11.34s finish_reason=stop usage={'prompt_tokens': 393, 'completion_tokens': 274}
+[attempt 1] validation FAIL (semantic): subtotal*tax_rate = 38400.0 与 tax_amount 384.0 不一致
+[attempt 2] latency=10.97s finish_reason=stop usage={'prompt_tokens': 745, 'completion_tokens': 273}
+[attempt 2] validation FAIL (semantic): items.amount 合计 6400.0 与 subtotal 6300.0 不一致 | subtotal*tax_rate = 37800.0 与 tax_amount 378.0 不一致
+[attempt 3] latency=10.04s finish_reason=stop usage={'prompt_tokens': 1121, 'completion_tokens': 273}
+[attempt 3] validation FAIL (semantic): items.amount 合计 6400.0 与 subtotal 6100.0 不一致 | subtotal*tax_rate = 36600.0 与 tax_amount 366.0 不一致
+[attempt 4] latency=11.02s finish_reason=stop usage={'prompt_tokens': 1497, 'completion_tokens': 273}
+[attempt 4] validation FAIL (semantic): items.amount 合计 6400.0 与 subtotal 6100.0 不一致 | subtotal*tax_rate = 36600.0 与 tax_amount 366.0 不一致
+[summary] attempts=4 total_latency=43.37s prompt_tokens=3756 completion_tokens=1093
+RESULT: FAIL (retries exhausted)
+LAST_ERRORS: items.amount 合计 6400.0 与 subtotal 6100.0 不一致 | subtotal*tax_rate = 36600.0 与 tax_amount 366.0 不一致
+EXIT_CODE=0

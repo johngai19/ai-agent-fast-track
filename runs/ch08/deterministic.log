@@ -1,0 +1,17 @@
+env: pydantic-ai==2.77.0 pydantic-ai-harness==0.77.0 python=3.12.3
+output: topic='pydantic-ai' points=['检查点在节点后保存快照', 'interrupt() 暂停等待人工决定'] sources=['检查点', '人审']
+PASS typed_agent (FunctionModel)
+testmodel output: {"lookup":"a 的说明文本"}
+PASS testability (TestModel called lookup)
+override output: success (no tool calls)
+PASS testability (override)
+delegated output: 核查结论已回收：断言成立。
+PASS delegation (agent as tool)
+graph output: 断言「检查点在每个节点执行后保存」核查结果：成立
+PASS delegation (pydantic-graph)
+saved revision: 1
+conflict as expected: Session changed in another process. Resume it again before continuing.
+saved revision after reload: 2
+PASS harness_store (SqliteSessionStore + SessionConflict)
+peers: ['checker', 'writer']
+PASS harness_store (PeerConnection shape)

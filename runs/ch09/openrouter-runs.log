@@ -1,0 +1,21 @@
+env: claude-agent-sdk==0.2.189 python=3.12.3 ANTHROPIC_BASE_URL=https://openrouter.ai/api ANTHROPIC_MODEL=anthropic/claude-sonnet-4.5 (OpenRouter Anthropic 形态端点，钥经环境变量注入，未落盘)
+date: 2026-12-06
+
+== ch09/basic_query.py
+assistant: 检查点（checkpoint）是在程序、系统或任务运行过程中，在某个特定时刻保存下来的状态快照，以便出错或中断后能从该点恢复继续，而不必从头开始。
+session: 186a0020-8273-4937-89fe-31f06260844e turns: 1 subtype: success is_error: False
+message counts: {'HookEventMessage': 2, 'SystemMessage': 1, 'AssistantMessage': 1, 'ResultMessage': 1}
+PASS basic_query
+
+== ch09/tools_permissions.py
+注：首次运行 max_turns=6 时以 error_max_turns 结束（模型多次调用 Read 后才找到延迟加载的 MCP 工具），上限改为 12 后通过。SDK 同时给出 CanUseToolShadowedWarning：allowed_tools 中整工具放行会先于 can_use_tool 回调自动批准。
+assistant: note.txt 的内容是"checkpoint saves state after each node"，word_count 统计其字符数为 38。
+result subtype: success turns: 9
+tools used: ['Read', 'Read', 'Read', 'Read', 'Read', 'ToolSearch', 'Read', 'mcp__texttools__word_count']
+PASS tools_permissions
+
+== ch09/subagent_session.py
+first answer: 子代理指出原句前后矛盾（检查点只在全部结束后保存一次，则中途崩溃时无检查点可用）。
+session: 89725a1b-cdd2-461f-99a1-8fe65e9b0f59
+resumed answer: 前后自相矛盾：检查点若只在任务全部结束后才保存一次，那么中途崩溃时还没有任何检查点，"从最近的检查点恢复"就无从谈起。
+PASS subagent_session

@@ -1,0 +1,6 @@
+{"id": "E01", "task": "请检索语料库中与护栏有关的文档，生成简报，给出主题、不少于两条要点并标注来源编号。", "keyword": "护栏", "expect_sources": ["D3"], "expect_keywords": ["检查"]}
+{"id": "E02", "task": "请检索语料库中与 MCP 协议有关的文档，生成简报，给出主题、不少于两条要点并标注来源编号。", "keyword": "MCP", "expect_sources": ["D2"], "expect_keywords": ["工具"]}
+{"id": "E03", "task": "请检索语料库中与移交有关的文档，生成简报，给出主题、不少于两条要点并标注来源编号。", "keyword": "移交", "expect_sources": ["D4"], "expect_keywords": ["控制权"]}
+{"id": "E04", "task": "请检索语料库中与 ReAct 有关的文档，生成简报，给出主题、不少于两条要点并标注来源编号。", "keyword": "ReAct", "expect_sources": ["D1"], "expect_keywords": ["推理"]}
+{"id": "E05", "task": "请检索语料库中与沙箱有关的文档，生成简报，给出主题、不少于两条要点并标注来源编号。", "keyword": "沙箱", "expect_sources": ["D6"], "expect_keywords": ["清单"]}
+{"id": "E06", "task": "请检索语料库中与会话有关的文档，生成简报，给出主题、不少于两条要点并标注来源编号。", "keyword": "会话", "expect_sources": ["D5"], "expect_keywords": ["上下文"]}

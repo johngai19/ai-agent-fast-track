@@ -1,0 +1,15 @@
+== ch03 extraction run: 2026-12-06T12:59:22+0800 ==
+BASE_URL=http://127.0.0.1:11435/v1 MODEL=lfm3:1.7b server_version=0.40.19
+DOC=resume MODE=schema_api MAX_RETRIES=3
+[attempt 1] latency=137.82s finish_reason=length usage={'prompt_tokens': 405, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens': 3691, 'total_tokens': 4096}
+[attempt 1] parse FAIL: Expecting ',' delimiter: line 21 column 26 (char 387)
+[attempt 2] latency=118.00s finish_reason=stop usage={'prompt_tokens': 606, 'prompt_tokens_details': {'cached_tokens': 401}, 'completion_tokens': 3187, 'total_tokens': 3793}
+[attempt 2] validation FAIL (schema): work_history.0.end: '至今' does not match '^\\d{4}-\\d{2}$'
+[attempt 3] latency=98.08s finish_reason=length usage={'prompt_tokens': 1616, 'prompt_tokens_details': {'cached_tokens': 602}, 'completion_tokens': 2480, 'total_tokens': 4096}
+[attempt 3] parse FAIL: Expecting value: line 1 column 1 (char 0)
+[attempt 4] latency=91.12s finish_reason=length usage={'prompt_tokens': 1668, 'prompt_tokens_details': {'cached_tokens': 1612}, 'completion_tokens': 2428, 'total_tokens': 4096}
+[attempt 4] parse FAIL: Expecting value: line 1 column 1 (char 0)
+[summary] attempts=4 total_latency=445.02s prompt_tokens=4295 completion_tokens=11786
+RESULT: FAIL (retries exhausted)
+LAST_ERRORS: JSON 语法错误：Expecting value: line 1 column 1 (char 0)
+EXIT_CODE=0

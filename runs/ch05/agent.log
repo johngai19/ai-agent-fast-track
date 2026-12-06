@@ -1,0 +1,19 @@
+model: { baseURL: 'http://localhost:11435/v1', modelName: 'lfm3:1.7b' }
+step 1: toolCalls=1 finish=tool-calls
+step 2: toolCalls=1 finish=tool-calls
+step 3: toolCalls=0 finish=stop
+answer: **搜索结果**  
+- 航班号：CA1234  
+- 出发地：深圳（Shenzhen）  
+- 到达地：上海（Shanghai）  
+- 日期：2026-12-10  
+- 上午最晚起飞时间：10:00 → 实际起飞时间 **07:35**（满足“上午十点前”要求）  
+- 航班座位余数：5 张  
+- 票价（人民币）：**890 CNY**
+
+**汇率换算**  
+- 890 CNY → **USD 124.60**（根据 `convertCurrency` 工具返回）
+
+**总结**  
+航班 **CA1234** 在 2026-12-10 从深圳出发至上海到达，上午 07:35 起飞，票价约 **124.60 美元**。如果需要进一步预订或查询其他航班，请告诉我！
+AGENT PASS

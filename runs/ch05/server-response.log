@@ -1,0 +1,1154 @@
+data: {"type":"start"}
+
+data: {"type":"start-step"}
+
+data: {"type":"reasoning-start","id":"reasoning-0"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"We"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" need"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" to"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" find"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" flights"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" from"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" Sh"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"enz"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"hen"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" ("}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"深圳"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":")"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" to"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" Shanghai"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" ("}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"上海"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":")"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" on"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" date"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" 202"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"6"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"-"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"12"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"-"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" with"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" latest"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" departure"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" time"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" before"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" 10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" AM"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"?"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" The"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" user"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" says"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" \""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"上"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"午"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"十"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"点"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"前"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"起"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"飞"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" meaning"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" before"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" 10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" AM"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" So"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" we"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" need"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" the"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" latest"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" departure"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" time"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" ("}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"most"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" late"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" but"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" still"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" before"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" 10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":")."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" The"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" tool"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" `"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"search"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"Fl"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"ights"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"`"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" has"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" parameters"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" from"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"_city"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" to"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"_city"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" date"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" and"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" optional"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" latest"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"_de"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"part"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"ure"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" We"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" should"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" set"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" latest"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"_de"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"part"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"ure"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" to"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" \""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\"?"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" Actually"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" it"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"'s"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" \""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"上"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"午"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"十"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"点"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"前"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" which"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" means"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" before"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" 10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" so"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" latest"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" departure"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" is"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" 09"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"59"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"?"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" Usually"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" they"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"'d"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" want"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" latest"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" departure"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" <="}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" 10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" The"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" parameter"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" `"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"latest"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"_de"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"part"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"ure"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"`"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" is"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" a"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" string"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" pattern"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" like"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" \""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"HH"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"MM"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" I"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" think"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" we"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" can"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" input"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" \""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" or"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" maybe"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" \""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"09"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"59"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\"?"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" Let"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"'s"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" read"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" description"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" \""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"搜索"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"航"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"班"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"，"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"按"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"出"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"发"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"城市"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"、"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"到"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"达"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"城市"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"、日"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"期"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"查询"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"航"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"班"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"，"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"返回"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"候"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"选"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"航"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"班"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"列表"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" Parameters"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" from"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"_city"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" to"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"_city"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" date"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" latest"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"_de"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"part"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"ure"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" optional"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" It"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" likely"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" filters"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" for"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" flights"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" depart"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"ing"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" no"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" later"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" than"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" that"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" time"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" So"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" if"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" we"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" give"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" \""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" it"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" will"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" return"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" flights"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" up"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" to"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" 10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" But"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" we"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" also"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" might"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" need"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" to"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" ensure"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" it"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"'s"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" before"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" 10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" exactly"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" Could"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" be"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" inclusive"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" Anyway"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\n\nThus"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" call"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" search"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"Fl"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"ights"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" with"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" from"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"_city"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"=\""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"深圳"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" to"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"_city"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"=\""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"上海"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" date"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"=\""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"202"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"6"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"-"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"12"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"-"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\","}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" latest"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"_de"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"part"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"ure"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"=\""}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"10"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":":"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" And"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" we"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" only"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" need"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" flight"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" number"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"(s"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":")."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" Return"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" only"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" flight"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" numbers"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"."}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"\n\nLet"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"'s"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" do"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":" that"}
+
+data: {"type":"reasoning-delta","id":"reasoning-0","delta":"."}
+
+data: {"type":"reasoning-end","id":"reasoning-0"}
+
+data: {"type":"tool-input-start","toolCallId":"call_zr6ws5ve","toolName":"searchFlights"}
+
+data: {"type":"tool-input-delta","toolCallId":"call_zr6ws5ve","inputTextDelta":"{\"from_city\":\"深圳\",\"to_city\":\"上海\",\"date\":\"2026-12-10\",\"latest_departure\":\"10:00\"}"}
+
+data: {"type":"tool-input-available","toolCallId":"call_zr6ws5ve","toolName":"searchFlights","input":{"from_city":"深圳","to_city":"上海","date":"2026-12-10","latest_departure":"10:00"}}
+
+data: {"type":"tool-output-available","toolCallId":"call_zr6ws5ve","output":[{"flight_no":"CA1234","from":"深圳","to":"上海","date":"2026-12-10","depart":"07:35","arrive":"09:55","seats":5,"price_cny":890}]}
+
+data: {"type":"finish-step"}
+
+data: {"type":"start-step"}
+
+data: {"type":"reasoning-start","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"We"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" need"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" to"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" parse"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" the"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" tool"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" response"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" The"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" search"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"Fl"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"ights"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" returned"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" a"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" list"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" with"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" one"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" entry"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"?"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" It"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" shows"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" an"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" object"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" with"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" fields"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" flight"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"_no"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":","}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" from"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":","}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" to"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":","}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" date"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":","}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" depart"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":","}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" arrive"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":","}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" seats"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":","}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" price"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"_c"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"ny"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" But"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" we"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" only"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" need"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" flight"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" number"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" ("}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"航"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"班"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"号"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":")."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" The"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" result"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" includes"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" \""}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"flight"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"_no"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"\":\""}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"CA"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"123"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"4"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"\"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" However"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":","}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" note"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" the"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" requirement"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":":"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" \""}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"上"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"午"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"十"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"点"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"前"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"起"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"飞"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"的"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"航"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"班"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"\""}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" i"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":".e"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":".,"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" departure"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" before"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" 10"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":":"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" AM"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" The"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" returned"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" flight"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" depart"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"s"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" at"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" 07"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":":"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"35"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" which"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" is"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" before"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" 10"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":":"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"00"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" So"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" flight"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" number"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" CA"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"123"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"4"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"\n\nThus"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" answer"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":":"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" CA"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"123"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"4"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" Poss"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"ibly"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" there"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" could"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" be"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" multiple"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" entries"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" but"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" only"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" one"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" shown"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" We"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"'ll"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" output"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" just"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" the"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" flight"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" number"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"\n\nLet"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"'s"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" double"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"-check"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" if"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" any"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" other"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" fields"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" needed"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"?"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" Only"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" flight"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" number"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" So"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" final"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" answer"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":":"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" 航"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"班"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"号"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" CA"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"123"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"4"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"\n\nBut"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" let"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"'s"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" ensure"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" correct"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" format"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":":"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" user"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" asked"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" in"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" Chinese"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":":"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" \""}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"查"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"202"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"6"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"-"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"12"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"-"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"10"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"深圳"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"到"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"上海"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"上"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"午"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"十"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"点"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"前"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"起"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"飞"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"的"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"航"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"班"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"，只"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"报"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"航"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"班"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"号"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"\"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" So"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" respond"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" with"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" just"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" the"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" flight"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" number"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" Use"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" quotes"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"?"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" Probably"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" plain"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" text"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"\n\nThus"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":" final"}
+
+data: {"type":"reasoning-delta","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5","delta":"."}
+
+data: {"type":"reasoning-end","id":"aitxt-6PGRpEK8dxittMDCdxMgGqa5"}
+
+data: {"type":"text-start","id":"txt-0"}
+
+data: {"type":"text-delta","id":"txt-0","delta":"CA"}
+
+data: {"type":"text-delta","id":"txt-0","delta":"123"}
+
+data: {"type":"text-delta","id":"txt-0","delta":"4"}
+
+data: {"type":"text-end","id":"txt-0"}
+
+data: {"type":"finish-step"}
+
+data: {"type":"finish","finishReason":"stop"}
+
+data: [DONE]
+

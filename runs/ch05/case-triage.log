@@ -1,0 +1,176 @@
+model: { baseURL: 'http://localhost:11435/v1', modelName: 'lfm3:1.7b' }
+NoObjectGeneratedError [AI_NoObjectGeneratedError]: No object generated: response did not match schema.
+    at Object.parseCompleteOutput (./ch05/node_modules/ai/src/generate-text/output.ts:186:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeGenerateText (./ch05/node_modules/ai/src/generate-text/generate-text.ts:1944:26)
+    ... 4 lines matching cause stack trace ...
+    at async withTimeoutRetry (./ch05/retry.ts:28:14)
+    at async main (./ch05/case-triage.ts:42:18) {
+  cause: TypeValidationError [AI_TypeValidationError]: Type validation failed: Value: {"function":"lookupOrder","arguments":{"order_no":"SO20261201007"}}.
+  Error message: [
+    {
+      "code": "invalid_value",
+      "values": [
+        "物流",
+        "退款",
+        "质量",
+        "咨询",
+        "其他"
+      ],
+      "path": [
+        "category"
+      ],
+      "message": "Invalid option: expected one of \"物流\"|\"退款\"|\"质量\"|\"咨询\"|\"其他\""
+    },
+    {
+      "code": "invalid_value",
+      "values": [
+        "高",
+        "中",
+        "低"
+      ],
+      "path": [
+        "priority"
+      ],
+      "message": "Invalid option: expected one of \"高\"|\"中\"|\"低\""
+    },
+    {
+      "expected": "string",
+      "code": "invalid_type",
+      "path": [
+        "order_no"
+      ],
+      "message": "Invalid input: expected string, received undefined"
+    },
+    {
+      "expected": "string",
+      "code": "invalid_type",
+      "path": [
+        "summary"
+      ],
+      "message": "Invalid input: expected string, received undefined"
+    },
+    {
+      "expected": "string",
+      "code": "invalid_type",
+      "path": [
+        "reply_draft"
+      ],
+      "message": "Invalid input: expected string, received undefined"
+    }
+  ]
+      at Function.wrap (./ch05/node_modules/ai/node_modules/@ai-sdk/provider/src/errors/type-validation-error.ts:106:12)
+      at safeValidateTypes (./ch05/node_modules/ai/node_modules/@ai-sdk/provider-utils/src/validate-types.ts:79:34)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Object.parseCompleteOutput (./ch05/node_modules/ai/src/generate-text/output.ts:180:32)
+      at async executeGenerateText (./ch05/node_modules/ai/src/generate-text/generate-text.ts:1944:26)
+      ... 2 lines matching cause stack trace ...
+      at async generateTextInternal (./ch05/node_modules/ai/src/generate-text/generate-text.ts:1978:10)
+      at async generateText (./ch05/node_modules/ai/src/generate-text/generate-text.ts:267:12)
+      at async withTimeoutRetry (./ch05/retry.ts:28:14) {
+    cause: ZodError: [
+      {
+        "code": "invalid_value",
+        "values": [
+          "物流",
+          "退款",
+          "质量",
+          "咨询",
+          "其他"
+        ],
+        "path": [
+          "category"
+        ],
+        "message": "Invalid option: expected one of \"物流\"|\"退款\"|\"质量\"|\"咨询\"|\"其他\""
+      },
+      {
+        "code": "invalid_value",
+        "values": [
+          "高",
+          "中",
+          "低"
+        ],
+        "path": [
+          "priority"
+        ],
+        "message": "Invalid option: expected one of \"高\"|\"中\"|\"低\""
+      },
+      {
+        "expected": "string",
+        "code": "invalid_type",
+        "path": [
+          "order_no"
+        ],
+        "message": "Invalid input: expected string, received undefined"
+      },
+      {
+        "expected": "string",
+        "code": "invalid_type",
+        "path": [
+          "summary"
+        ],
+        "message": "Invalid input: expected string, received undefined"
+      },
+      {
+        "expected": "string",
+        "code": "invalid_type",
+        "path": [
+          "reply_draft"
+        ],
+        "message": "Invalid input: expected string, received undefined"
+      }
+    ]
+        at new ZodError (file://./ch05/node_modules/zod/v4/core/core.js:30:39)
+        at file://./ch05/node_modules/zod/v4/core/parse.js:53:20
+        at Object.validate (./ch05/node_modules/ai/node_modules/@ai-sdk/provider-utils/src/schema.ts:279:30)
+        at safeValidateTypes (./ch05/node_modules/ai/node_modules/@ai-sdk/provider-utils/src/validate-types.ts:71:39)
+        at Object.parseCompleteOutput (./ch05/node_modules/ai/src/generate-text/output.ts:180:38)
+        at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+        at async executeGenerateText (./ch05/node_modules/ai/src/generate-text/generate-text.ts:1944:26)
+        at async runWithTracingChannelSpan (./ch05/node_modules/ai/src/telemetry/tracing-channel-publisher.ts:78:12)
+        at async runInTracingChannelSpan (./ch05/node_modules/ai/src/telemetry/create-telemetry-dispatcher.ts:203:7)
+        at async generateTextInternal (./ch05/node_modules/ai/src/generate-text/generate-text.ts:1978:10),
+    value: { function: 'lookupOrder', arguments: [Object] },
+    context: undefined,
+    [Symbol(vercel.ai.error)]: true,
+    [Symbol(vercel.ai.error.AI_TypeValidationError)]: true
+  },
+  text: '{\n' +
+    '  "function": "lookupOrder",\n' +
+    '  "arguments": {\n' +
+    '    "order_no": "SO20261201007"\n' +
+    '  }\n' +
+    '}',
+  response: {
+    id: 'chatcmpl-392',
+    timestamp: 2026-12-06T13:21:20.000Z,
+    modelId: 'lfm3:1.7b',
+    headers: {
+      'content-length': '833',
+      'content-type': 'application/json',
+      date: 'Sun, 06 Dec 2026 13:21:20 GMT'
+    },
+    body: undefined,
+    messages: [ [Object] ]
+  },
+  usage: {
+    inputTokens: 175,
+    inputTokenDetails: {
+      noCacheTokens: 175,
+      cacheReadTokens: 0,
+      cacheWriteTokens: undefined
+    },
+    outputTokens: 132,
+    outputTokenDetails: { textTokens: 132, reasoningTokens: 0 },
+    totalTokens: 307,
+    raw: {
+      prompt_tokens: 175,
+      completion_tokens: 132,
+      total_tokens: 307,
+      prompt_tokens_details: [Object]
+    }
+  },
+  finishReason: 'stop',
+  [Symbol(vercel.ai.error)]: true,
+  [Symbol(vercel.ai.error.AI_NoObjectGeneratedError)]: true
+}

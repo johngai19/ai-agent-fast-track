@@ -1,0 +1,14 @@
+# 《快速学会 AI Agent 技术》配套仓库依赖锁定（原型阶段，2026-12-02）
+# 运行环境：Python 3.12.3（实测；本书最低要求 Python 3.11+）
+# ch01 / ch02 原型只使用 Python 标准库，无第三方依赖。
+# 后续章节引入框架时，按定盘附录 A 版本锁定表在此逐项钉死精确版本。
+# ch03 结构化抽取校验层（2026-12-06 实测环境版本）：
+jsonschema==4.10.3
+# ch07 LangGraph（2026-12-06 实测锁定）：
+langgraph==1.2.25
+langgraph-checkpoint-sqlite==3.1.3
+# ch08 Pydantic AI 与 Harness（2026-12-06 实测锁定）：
+pydantic-ai==2.77.0
+pydantic-ai-harness==0.77.0
+# ch09 Claude Agent SDK（2026-12-06 实测锁定）：
+claude-agent-sdk==0.2.189

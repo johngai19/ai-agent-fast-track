@@ -1,0 +1,6 @@
+=== ch16-smoke
+health: {'status': 'ok', 'model': 'deepseek/deepseek-chat-v3.1', 'corpus_docs': 6}
+brief: 200 {"request_id": "254b819cdeeb", "briefing": {"topic": "护栏的定义与功能", "points": ["护栏是在Agent运行前后执行的检查程序，包括输入护栏和输出护栏，分别负责拦截越界请求与敏感信息，以及核对格式、引用与合规要求。", "护栏触发后通常以异常形式中断运行，由调用方决定后续处理方式，如提示用户或转人工处理。"], "sources": ["D3"]}, "elapsed_s": 2.19}
+trace events: ['search', 'write', 'done']
+PASS smoke_test
+exit=0

@@ -1,0 +1,7 @@
+HumanMessage 查 2026-12-10 深圳到上海、上午十点前起飞的航班，并把票价换算成美元。
+AIMessage 
+ToolMessage [{"flight_no": "CA1234", "from": "深圳", "to": "上海", "date": "2026-12-10", "depart": "07:35", "arrive": "09:55", "seats": 5, "price_cny": 890}]
+AIMessage 
+ToolMessage {"amount_cny": 890.0, "target": "USD", "converted": 124.6}
+AIMessage 在 **2026-12-10** 的深圳→上海航班中，满足“上午十点前起飞”（即最晚 09:59）的航班如下：  | 航班号 | 出发时间 | 到达时间 | 票价（人民币） | |--------|----------|----------|----------------| | CA1234 | 07:35    |
+AGENT PASS

@@ -1,0 +1,6 @@
+SystemMessage 你是一个研究助理。课题是低空经济政策，范围是深圳与香港。回答只依据给定资料与对话历史，资料不足时明确说明。
+HumanMessage 先确认课题范围。
+AIMessage 已确认：低空经济政策，深圳与香港。
+HumanMessage 用一句话复述课题与范围。
+answer: 课题为低空经济政策，研究范围涵盖深圳与香港两个城市。
+PROMPT PASS

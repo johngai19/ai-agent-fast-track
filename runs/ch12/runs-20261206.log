@@ -1,0 +1,9 @@
+第 12 章运行记录（2026-12-06）
+- crew_demo.py PASS（crewai 1.15.47，OpenRouter deepseek/deepseek-chat-v3.1）：
+  检索员与撰稿人顺序流水线完成简报，引用 D3
+- llama_demo.py PASS（llama-index 0.14.26，同上模型）：FunctionAgent 调用语料工具作答，标注 D3
+  注：0.14.26 的 FunctionTool 须用 from_defaults 构造，直接传函数会因缺 metadata 报错
+- mastra/index.ts PASS（@mastra/core 1.86.0，同上模型）：Agent 加 createTool 工具作答正确；
+  createDurableAgent 位于 @mastra/core/agent/durable，包装既有 Agent（包内文档核对）
+- misc_check.py PASS：google-adk 2.15.1 的 Agent 与 agent-framework 1.26.0 的 Agent
+  均完成最小构造（1.26.0 顶层入口为 Agent，client 参数传 OpenAIChatClient）

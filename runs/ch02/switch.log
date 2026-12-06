@@ -1,0 +1,5 @@
+CASE local-mock: base_url=http://127.0.0.1:18001 model=lfm3-1.7b reply=[local-mock] mock reply for model=lfm3-1.7b
+CASE local-mock: PASS
+CASE cloud-mock: base_url=http://127.0.0.1:18002 model=gateway-demo-model reply=[cloud-mock] mock reply for model=gateway-demo-model
+CASE cloud-mock: PASS
+EXPECTATION: PASS

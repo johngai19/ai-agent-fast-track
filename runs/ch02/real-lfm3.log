@@ -1,0 +1,24 @@
+== real backend demo: 2026-12-02T23:10:07+08:00 ==
+env: MODEL_BASE_URL=http://127.0.0.1:11435/v1 MODEL_NAME=lfm3:1.7b ollama_server=0.40.19 (user-local)
+BASE_URL=http://127.0.0.1:11435/v1 MODEL=lfm3:1.7b
+[step1] latency=8.33s finish_reason=tool_calls
+[step1] usage={"prompt_tokens": 200, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens": 146, "total_tokens": 346}
+[step1] raw message={"role": "assistant", "content": "", "reasoning": "We need to find flights from Shenzhen (深圳) to Shanghai (上海) on 2026-12-10, with departure before 10 AM. The tool `search_flights` requires parameters: from_city, to_city, date. It doesn't have a parameter for time or specific flight times; it returns available flights and their departure times. So we just call the tool with those dates and cities. Then we can filter results for those that depart before 10 AM. Let's do that.", "tool_calls": [{"id": "call_uwf1dg0i", "index": 0, "type": "function", "function": {"name": "search_flights", "arguments": "{\"from_city\":\"深圳\",\"to_city\":\"上海\",\"date\":\"2026-12-10\"}"}}]}
+[check1] structured tool_calls present: PASS (count=1)
+[check2] function name == search_flights: PASS (got=search_flights)
+[check3] arguments parse+schema: PASS args={"from_city": "深圳", "to_city": "上海", "date": "2026-12-10"}
+[step2] latency=9.94s finish_reason=stop
+[step2] usage={"prompt_tokens": 450, "prompt_tokens_details": {"cached_tokens": 345}, "completion_tokens": 280, "total_tokens": 730}
+[step2] final content=在 2026-12-10 从深圳到上海的航班中，有以下符合“上午十点前起飞”的航班：
+
+- **航班号**: CA1234  
+- **起飞时间**: 07:35  
+- **到达时间**: 09:55  
+- **剩余座位**: 5 张  
+- **价格**: 890 元  
+
+另外还有一班 MU5678，但其起飞时间为 11:20（超过 10 点），不符合条件。
+[check4] final answer cites tool result (CA1234): PASS
+[summary] steps=2 prompt_tokens=650 completion_tokens=426 total_latency=18.28s
+RESULT: PASS
+EXIT_CODE=0

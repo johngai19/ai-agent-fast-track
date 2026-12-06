@@ -1,0 +1,4 @@
+=== ch14-claude
+{'topic': 'Agent 护栏的常见形态与作用', 'points': ['护栏是在 Agent 运行前后执行的检查程序，分为输入护栏和输出护栏：输入护栏在模型处理用户输入之前运行，负责拦截越界请求与敏感信息；输出护栏在产出交付之前运行，负责核对格式、引用与合规要求。', '护栏触发后通常以异常形式中断本次运行，由调用方决定是提示用户还是转人工处理。'], 'sources': ['D3']}
+PASS check: topic=Agent 护栏的常见形态与作用 points=2 sources=['D3'] tool_calls=1
+PASS claude_impl

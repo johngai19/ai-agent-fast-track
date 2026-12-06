@@ -1,0 +1,3 @@
+crewai==1.15.47
+crewai-cli==1.15.47
+crewai-core==1.15.47

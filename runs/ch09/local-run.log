@@ -1,0 +1,67 @@
+{
+  "changed_lines": 6,
+  "findings": [
+    {
+      "rule": "unused-import",
+      "severity": "low",
+      "path": "app/service.py",
+      "lineno": 1,
+      "evidence": "import os",
+      "message": "导入的 os 在文件中未被使用"
+    },
+    {
+      "rule": "unused-import",
+      "severity": "low",
+      "path": "app/service.py",
+      "lineno": 2,
+      "evidence": "import json",
+      "message": "导入的 json 在文件中未被使用"
+    },
+    {
+      "rule": "eval-exec",
+      "severity": "high",
+      "path": "app/service.py",
+      "lineno": 6,
+      "evidence": "return eval(req[\"expr\"])",
+      "message": "对动态输入使用 eval 或 exec 存在注入风险"
+    },
+    {
+      "rule": "bare-except",
+      "severity": "medium",
+      "path": "app/service.py",
+      "lineno": 7,
+      "evidence": "except:",
+      "message": "裸 except 会吞掉全部异常类型，异常处理应写明类型"
+    },
+    {
+      "rule": "mutable-default",
+      "severity": "medium",
+      "path": "app/service.py",
+      "lineno": 7,
+      "evidence": "def handle(req, cache=[]):",
+      "message": "可变对象作默认参数会在多次调用间共享状态"
+    },
+    {
+      "rule": "print-in-prod",
+      "severity": "low",
+      "path": "app/service.py",
+      "lineno": 8,
+      "evidence": "print(\"failed\")",
+      "message": "新增 print 调用，服务代码应使用日志接口"
+    },
+    {
+      "rule": "todo-left",
+      "severity": "low",
+      "path": "app/service.py",
+      "lineno": 9,
+      "evidence": "# TODO 上线前补重试",
+      "message": "变更中留有 TODO 或 FIXME 标记"
+    }
+  ],
+  "summary": {
+    "high": 1,
+    "medium": 2,
+    "low": 4
+  }
+}
+CLEAN findings: 0

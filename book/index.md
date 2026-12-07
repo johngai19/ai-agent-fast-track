@@ -1,0 +1,94 @@
+# 主题索引
+
+条目按拼音序排列，章号为该条目首次得到系统讲解的章节。
+
+- A2A 第 11 章
+- Agent Card 第 11 章
+- Agent 评测（AgentBench、GAIA、SWE-bench） 附录 C
+- AgentBench（多环境交互任务） 第 10 章
+- Claude Agent SDK 第 9 章
+- CrewAI 第 12 章
+- GAIA（多步助理任务） 附录 C
+- LangChain 第 6 章
+- LangGraph 第 7 章
+- LlamaIndex 第 12 章
+- MCP 服务端（MCP server） 第 12 章
+- Mastra 第 12 章
+- OpenAI Agents SDK 第 10 章
+- Pydantic AI 第 8 章
+- ReAct 第 1 章
+- SWE-bench（仓库级问题修复） 第 9 章
+- Vercel AI SDK 第 5 章
+- 上下文（context） 第 1 章
+- 上下文窗口（context window） 第 5 章
+- 上下文预算（Context Budget） 第 6 章
+- 人审介入（human-in-the-loop） 第 1 章
+- 人工介入（Human-in-the-Loop） 第 4 章
+- 代码 Agent 与软件任务（SWE-bench、SWE-agent） 附录 C
+- 任务移交（Handoff） 附录 C
+- 会话（session） 第 1 章
+- 依赖注入（dependency injection） 第 8 章
+- 分档路由（Tiered Routing） 第 16 章
+- 反思、自我修正与结果检查（Self-Refine、Reflexion） 附录 C
+- 向量检索（vector search） 第 6 章
+- 回喂（feedback / retry with feedback） 第 1 章
+- 回归评估（Regression Evaluation） 附录 C
+- 在线评估（Online Evaluation） 附录 C
+- 基准（主要评估对象） 第 9 章
+- 外部记忆与上下文管理（MemGPT、A-MEM） 附录 C
+- 多 Agent 协作（AutoGen、MetaGPT、ChatDev） 第 5 章
+- 多 Agent 社会模拟（Generative Agents） 附录 C
+- 委派契约（Delegation Contract） 附录 C
+- 子代理（subagent） 第 9 章
+- 审批流（Approval Workflow） 第 4 章
+- 审批门（Approval Gate） 附录 C
+- 工件（Artifact） 第 11 章
+- 工作记忆（Working Memory） 附录 C
+- 工具注册（tool registration） 第 2 章
+- 工具调用（tool calling / function calling） 第 1 章
+- 工具调用与 API 检索（Toolformer、Gorilla） 附录 C
+- 幂等键（Idempotency Key） 第 1 章
+- 情景记忆（Episodic Memory） 附录 C
+- 执行轨迹（Execution Trace） 附录 C
+- 护栏（guardrail） 第 1 章
+- 提示注入（prompt injection） 第 1 章
+- 提示缓存（Prompt Caching） 第 2 章
+- 摘要压缩（Summary Compression） 第 1 章
+- 智能体（agent） 第 1 章
+- 智能体循环（agent loop） 第 4 章
+- 校验器（validator） 第 2 章
+- 检查点（checkpoint） 第 1 章
+- 检索增强生成（retrieval-augmented generation（RAG）） 第 6 章
+- 模型上下文协议（Model Context Protocol（MCP）） 附录 C
+- 正文主题（建议文献） 附录 C
+- 步数上限（step limit） 第 1 章
+- 沙箱（sandbox） 第 1 章
+- 流式输出（streaming） 第 2 章
+- 灰度发布（canary release） 第 16 章
+- 熔断器（Circuit Breaker） 第 4 章
+- 版本锁定（version pinning） 第 2 章
+- 环境交互与具身任务（MineDojo、Voyager） 附录 C
+- 离线评估集（Offline Evaluation Set） 附录 C
+- 移交（handoff） 第 1 章
+- 类型安全（type safety） 第 8 章
+- 系统提示（system prompt） 第 1 章
+- 结构化输出（structured output） 第 1 章
+- 编排者（Orchestrator） 第 10 章
+- 能力协商（Capability Negotiation） 第 8 章
+- 能力边界（capability boundary） 第 1 章
+- 规划与多步推理（Tree of Thoughts、LATS） 附录 C
+- 记忆巩固（Memory Consolidation） 附录 C
+- 记忆时效（Memory Time-to-Live） 附录 C
+- 记忆来源标记（Memory Provenance） 附录 C
+- 记忆检索键（Memory Retrieval Key） 附录 C
+- 评估集（evaluation set） 第 12 章
+- 语义记忆（Semantic Memory） 附录 C
+- 轨迹（trajectory / trace） 第 1 章
+- 轨迹偏离度（Trajectory Deviation） 第 15 章
+- 轨迹评估（trajectory evaluation） 第 1 章
+- 采样参数（sampling parameters） 第 1 章
+- 量化（quantization） 第 2 章
+- 金丝雀发布（Canary Release） 附录 C
+- 长期记忆（Long-term Memory） 第 6 章
+- 降级（fallback / degradation） 第 1 章
+- 降级策略（Fallback Policy） 第 5 章

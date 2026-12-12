@@ -1,0 +1,10 @@
+== ollama upgrade record: 2026-12-02T23:10:44+08:00 ==
+[before] system service: ollama 0.22.1 (/usr/local/bin/ollama, systemd ollama.service, User=ollama, OLLAMA_HOST=0.0.0.0:11434) - untouched: ccbox user has no passwordless sudo
+[install] user-local: ~/ollama-0.40.19/ from official GitHub release v0.40.19 ollama-linux-amd64.tar.zst (1,649,689,331 bytes)
+[client] ollama client version is 0.40.19 (binary ~/ollama-0.40.19/bin/ollama)
+[server /api/version @127.0.0.1:11435] {"version":"0.40.19"}
+[serve] OLLAMA_HOST=127.0.0.1:11435 OLLAMA_MODELS=~/ollama-0.40.19/models, setsid nohup, log ~/ollama-0.40.19/serve.log, compute=cpu 13.4GiB
+[models]
+NAME         ID              SIZE      MODIFIED       
+lfm3:1.7b    b36a103fe2f8    1.1 GB    52 seconds ago    
+[model detail] lfm3:1.7b arch=lfm3 params=1.7B quant=Q4_K_M ctx=262144 requires>=0.40.13 capabilities=completion,tools,thinking

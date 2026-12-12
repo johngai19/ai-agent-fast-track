@@ -1,0 +1,77 @@
+== Ollama Cloud real-backend comparison test: 2026-12-02T23:15:43+08:00 ==
+endpoint: https://ollama.com/v1 (Ollama Cloud, OpenAI-compatible); same ch02/run_real_demo.py, only env vars changed
+[registry] GET /v1/models with account key:
+count=25
+  beam
+  clef:27b
+  deepseek-v4-pro:0813
+  deepseek-v4.1-flash
+  deepseek-v4.1-flash:1017
+  gemma4:31b
+  glm-5.2
+  glm-5.3
+  glm-5.3-flash
+  gpt-oss:120b
+  gpt-oss:20b
+  hy4
+  inkling-2-small
+  kimi-k2.6
+  kimi-k2.7-code
+  kimi-k3
+  kimi-k3.1-pro
+  mimo-v2.6-flash
+  mimo-v2.6-pro
+  minimax-m3
+  minimax-m3.1-flash
+  mistral-large-4
+  muse-spark-open
+  nemotron-3-super
+  nemotron-3-ultra
+deepseek-v4.1-flash present: True
+gemma4:31b (Gemma 4 31B) present: True
+--- CASE cloud-deepseek ---
+BASE_URL=https://ollama.com/v1 MODEL=deepseek-v4.1-flash
+[step1] latency=0.77s finish_reason=tool_calls
+[step1] usage={"prompt_tokens": 417, "completion_tokens": 97, "total_tokens": 514, "prompt_tokens_details": {"cached_tokens": 0}}
+[step1] raw message={"role": "assistant", "content": "我先帮您查询 2026-12-10 深圳到上海的航班。", "tool_calls": [{"id": "call_v6lbfpn9", "index": 0, "type": "function", "function": {"name": "search_flights", "arguments": "{\"from_city\":\"深圳\",\"to_city\":\"上海\",\"date\":\"2026-12-10\"}"}}]}
+[check1] structured tool_calls present: PASS (count=1)
+[check2] function name == search_flights: PASS (got=search_flights)
+[check3] arguments parse+schema: PASS args={"from_city": "深圳", "to_city": "上海", "date": "2026-12-10"}
+[step2] latency=1.78s finish_reason=stop
+[step2] usage={"prompt_tokens": 616, "completion_tokens": 190, "total_tokens": 806, "prompt_tokens_details": {"cached_tokens": 384}}
+[step2] final content=2026-12-10 深圳 → 上海，查询到 2 个航班，其中**上午十点前起飞**的只有 1 个：
+
+| 航班号 | 起飞 | 到达 | 余票 | 价格 |
+|---|---|---|---|---|
+| **CA1234** ✅ | 07:35 | 09:55 | 5 张 | ¥890 |
+
+另一个航班 **MU5678** 起飞时间为 11:20（到达 13:40，余票 2 张，¥760），不符合您「十点前起飞」的要求，供您参考。
+
+需要我帮您预订 CA1234 吗？
+[check4] final answer cites tool result (CA1234): PASS
+[summary] steps=2 prompt_tokens=1033 completion_tokens=287 total_latency=2.55s
+RESULT: PASS
+EXIT_CODE=0
+--- CASE cloud-gemma4-31b ---
+BASE_URL=https://ollama.com/v1 MODEL=gemma4:31b
+[step1] latency=0.62s finish_reason=tool_calls
+[step1] usage={"prompt_tokens": 195, "completion_tokens": 40, "total_tokens": 235, "prompt_tokens_details": {"cached_tokens": 0}}
+[step1] raw message={"role": "assistant", "content": "", "tool_calls": [{"id": "call_hkr6e96z", "index": 0, "type": "function", "function": {"name": "search_flights", "arguments": "{\"date\":\"2026-12-10\",\"from_city\":\"深圳\",\"to_city\":\"上海\"}"}}]}
+[check1] structured tool_calls present: PASS (count=1)
+[check2] function name == search_flights: PASS (got=search_flights)
+[check3] arguments parse+schema: PASS args={"date": "2026-12-10", "from_city": "深圳", "to_city": "上海"}
+[step2] latency=0.81s finish_reason=stop
+[step2] usage={"prompt_tokens": 348, "completion_tokens": 131, "total_tokens": 479, "prompt_tokens_details": {"cached_tokens": 160}}
+[step2] final content=为您查询到 2026-12-10 从深圳到上海的航班，其中上午十点前起飞的航班如下：
+
+*   **航班号**：CA1234
+*   **起飞时间**：07:35
+*   **到达时间**：09:55
+*   **余票**：5张
+*   **价格**：890元
+
+其他航班（如 MU5678）在十点之后起飞，故未列出。请问需要为您预订该航班吗？
+[check4] final answer cites tool result (CA1234): PASS
+[summary] steps=2 prompt_tokens=543 completion_tokens=171 total_latency=1.43s
+RESULT: PASS
+EXIT_CODE=0

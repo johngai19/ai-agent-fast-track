@@ -1,0 +1,13 @@
+probe date: 2026-12-02T19:01:17+08:00 host: pcr6800h
+python: Python 3.12.3
+ollama version: ollama version is 0.22.1
+--- ollama /api/tags (no credentials) ---
+{"models":[{"name":"huihui_ai/gemma-4-abliterated:e2b","model":"huihui_ai/gemma-4-abliterated:e2b","modified_at":"2026-05-02T22:42:04.275827693+08:00","size":7162405953,"digest":"7c4fbc4573d646fa7a2bcd940cd682a57c5717fcd1b48fd96ea45b1ef24d499f","details":{"parent_model":"","format":"gguf","family":"gemma4","families":["gemma4"],"parameter_size":"5.1B","quantization_level":"Q4_K_M"}}]}
+--- ollama list ---
+NAME                                 ID              SIZE      MODIFIED     
+huihui_ai/gemma-4-abliterated:e2b    7c4fbc4573d6    7.2 GB    7 months ago    
+LFM3 check: no LFM3 model in list above -> LFM3-1.7B NOT installed on ccbox (blocked for real-model demo until pulled)
+--- fleet gateway http://llm.home.johngai.com:30400/v1/models (no credentials) ---
+{"error":{"message":"Authentication Error, No api key passed in.","type":"auth_error","param":null,"code":"401"}}
+http_code=401
+interpretation: HTTP 401 = gateway reachable, auth required; no key used in this probe

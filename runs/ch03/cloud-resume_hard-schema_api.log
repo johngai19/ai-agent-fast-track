@@ -1,0 +1,11 @@
+== ch03 extraction run: 2026-12-06T13:14:11+0800 ==
+BASE_URL=https://ollama.com/v1 MODEL=deepseek-v4.1-flash server_version=0.0.0
+DOC=resume_hard MODE=schema_api MAX_RETRIES=3
+[attempt 1] latency=8.27s finish_reason=stop usage={'prompt_tokens': 350, 'completion_tokens': 3432, 'total_tokens': 3782, 'prompt_tokens_details': {'cached_tokens': 0}}
+[attempt 1] validation FAIL (schema): (root): 'phone' is a required property | (root): 'email' is a required property | (root): 'years_experience' is a required property | (root): 'current_title' is a required property | (root): 'work_history' is a required property | (root): Additional properties are not allowed ('contact', 'experience_years', 'referrer', 'work_experience' were unexpected) | education: {'school': '中山大学', 'major': '信息管理与信息系统', 'degree': '本科', 'graduation_year': 2014} is not of type 'array'
+[attempt 2] latency=1.15s finish_reason=stop usage={'prompt_tokens': 1443, 'completion_tokens': 324, 'total_tokens': 1767, 'prompt_tokens_details': {'cached_tokens': 256}}
+[attempt 2] validation PASS (schema + semantic)
+[summary] attempts=2 total_latency=9.42s prompt_tokens=1793 completion_tokens=3756
+RESULT: PASS
+DATA: {"name": "李婉清", "phone": "139 2741 8850", "email": "liwanqing88@163.com", "years_experience": 5, "current_title": "高级产品经理", "skills": ["Axure", "SQL", "Python 数据分析", "A/B 测试", "用户访谈"], "education": [{"school": "中山大学", "major": "信息管理与信息系统", "degree": "本科", "graduation_year": 2014}], "work_history": [{"company": "深圳云启科技有限公司", "title": "高级产品经理", "start": "2021-04", "end": null}, {"company": "广州橙子科技有限公司", "title": "产品经理", "start": "2018-07", "end": "2021-03"}]}
+EXIT_CODE=0

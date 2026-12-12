@@ -1,0 +1,11 @@
+== ch03 extraction run: 2026-12-06T13:14:21+0800 ==
+BASE_URL=https://ollama.com/v1 MODEL=deepseek-v4.1-flash server_version=0.0.0
+DOC=invoice MODE=schema_api MAX_RETRIES=3
+[attempt 1] latency=6.39s finish_reason=stop usage={'prompt_tokens': 370, 'completion_tokens': 2326, 'total_tokens': 2696, 'prompt_tokens_details': {'cached_tokens': 0}}
+[attempt 1] validation FAIL (schema): (root): 'issue_date' is a required property | (root): 'seller' is a required property | (root): 'buyer' is a required property | (root): 'subtotal' is a required property | (root): 'currency' is a required property | (root): Additional properties are not allowed ('buyer_name', 'buyer_tax_id', 'invoice_date', 'invoice_type', 'seller_name', 'seller_tax_id', 'total_amount', 'total_with_tax_in_words' were unexpected)
+[attempt 2] latency=2.08s finish_reason=stop usage={'prompt_tokens': 1431, 'completion_tokens': 430, 'total_tokens': 1861, 'prompt_tokens_details': {'cached_tokens': 256}}
+[attempt 2] validation PASS (schema + semantic)
+[summary] attempts=2 total_latency=8.47s prompt_tokens=1801 completion_tokens=2756
+RESULT: PASS
+DATA: {"invoice_code": "031002400111", "invoice_number": "87654321", "issue_date": "2026-11-18", "seller": {"name": "上海云杉科技有限公司", "tax_id": "91310115MA1K9TUD82"}, "buyer": {"name": "杭州星野文化传播有限公司", "tax_id": "91330108MA2B7KXQ4P"}, "items": [{"name": "技术咨询服务", "quantity": 2, "unit_price": 1500.0, "amount": 3000.0}, {"name": "系统运维服务", "quantity": 1, "unit_price": 2800.0, "amount": 2800.0}, {"name": "培训服务", "quantity": 5, "unit_price": 120.0, "amount": 600.0}], "subtotal": 6400.0, "tax_rate": 0.06, "tax_amount": 384.0, "total_with_tax": 6784.0, "currency": "CNY"}
+EXIT_CODE=0

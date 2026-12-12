@@ -55,7 +55,7 @@ STUB_RESULT = {
 
 
 def post_chat(messages, with_tools):
-    payload = {"model": MODEL, "messages": messages, "temperature": 0.3}
+    payload = {"model": MODEL, "messages": messages}
     if with_tools:
         payload["tools"] = TOOLS
     body = json.dumps(payload).encode("utf-8")

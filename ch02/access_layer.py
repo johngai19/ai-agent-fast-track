@@ -34,12 +34,14 @@ class AccessLayer:
         self.api_key = api_key or os.environ.get("MODEL_API_KEY") or ""
         self.timeout = timeout
 
-    def chat(self, messages: list, temperature: float = 0.3) -> str:
-        payload = json.dumps({
+    def chat(self, messages: list, temperature: float | None = None) -> str:
+        body = {
             "model": self.model,
             "messages": messages,
-            "temperature": temperature,
-        }).encode("utf-8")
+        }
+        if temperature is not None:
+            body["temperature"] = temperature
+        payload = json.dumps(body).encode("utf-8")
         req = urllib.request.Request(
             f"{self.base_url}/chat/completions", data=payload,
             headers={"Content-Type": "application/json",

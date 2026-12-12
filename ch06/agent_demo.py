@@ -4,7 +4,7 @@
 """
 from langchain.agents import create_agent
 
-from model import get_model
+from model import get_model, content_text
 from tools import search_flights, convert_currency
 
 SYSTEM = ("你是一个研究助理，使用工具完成任务。"
@@ -21,7 +21,7 @@ def main():
          "并把票价换算成美元。"}]})
     for msg in result["messages"]:
         print(type(msg).__name__, str(msg.content)[:160].replace("\n", " "))
-    final = result["messages"][-1].content
+    final = content_text(result["messages"][-1].content)
     assert "CA1234" in final, "最终答复未引用 CA1234"
     print("AGENT PASS")
 

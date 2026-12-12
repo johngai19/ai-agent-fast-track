@@ -9,7 +9,7 @@ from langchain.agents.middleware import (
     ModelCallLimitMiddleware, ToolRetryMiddleware, wrap_tool_call)
 from langchain_core.tools import tool
 
-from model import get_model
+from model import get_model, content_text
 from tools import search_flights
 
 CALLS = {"flaky_rate": 0, "tool_log": []}
@@ -46,7 +46,7 @@ def main():
         {"role": "user", "content":
          "查 2026-12-10 深圳到上海、上午十点前起飞的航班，"
          "再用 flaky_rate 查美元汇率，把票价换算成美元。"}]})
-    final = result["messages"][-1].content
+    final = content_text(result["messages"][-1].content)
     print("tool calls seen:", CALLS["tool_log"])
     print("flaky_rate executions:", CALLS["flaky_rate"])
     print("final:", final[:300])

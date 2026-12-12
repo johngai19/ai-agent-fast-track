@@ -7,7 +7,7 @@ import os
 from langchain_openai import ChatOpenAI
 
 
-def get_model(temperature: float = 0.3) -> ChatOpenAI:
+def get_model(temperature: float | None = None) -> ChatOpenAI:
     return ChatOpenAI(
         base_url=os.environ.get("MODEL_BASE_URL",
                                 "http://localhost:11434/v1"),
@@ -16,3 +16,18 @@ def get_model(temperature: float = 0.3) -> ChatOpenAI:
         temperature=temperature,
         timeout=300,
     )
+
+def content_text(content) -> str:
+    """把消息正文取为纯文本。正文可能是字符串，也可能是内容块
+    列表（现行云端推理模型经兼容端点返回 reasoning 与 text 块），
+    后者只拼接其中的文本块。"""
+    if isinstance(content, str):
+        return content
+    parts = []
+    for block in content or []:
+        if isinstance(block, dict):
+            if block.get("type") == "text":
+                parts.append(block.get("text", ""))
+        elif getattr(block, "type", None) == "text":
+            parts.append(getattr(block, "text", ""))
+    return "".join(parts)

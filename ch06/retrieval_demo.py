@@ -13,7 +13,7 @@ from langchain_core.tools import tool
 from langchain_core.vectorstores import InMemoryVectorStore
 from langchain_openai import OpenAIEmbeddings
 
-from model import get_model
+from model import get_model, content_text
 
 DOCS = [
     Document(page_content="公司差旅标准：经济舱适用于航程四小时以内的航班；"
@@ -56,7 +56,7 @@ def main():
     result = agent.invoke({"messages": [
         {"role": "user", "content":
          "下周去上海出差，航程三小时，按公司标准订什么舱位？"}]})
-    final = result["messages"][-1].content
+    final = content_text(result["messages"][-1].content)
     print("final:", final[:400])
     assert "经济舱" in final, "答复未用上检索到的差旅标准"
     print("RETRIEVAL PASS")

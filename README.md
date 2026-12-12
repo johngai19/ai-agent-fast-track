@@ -1,79 +1,33 @@
-# 《快速学会 AI Agent 技术》配套源码
+# 配套仓库本地镜像（只放索引与留痕，不放代码正本与凭据）
 
-本书全部示例代码的配套仓库，按章组织，可独立运行。本仓库只包含配套源码、测试语料与运行记录，不包含书稿正文。
+- 代码正本：ccbox（pcr6800h）`~/tutorial-book-code/`（已 git init）
+- 施工方式：2026-12-02 Lily 经 SSH 手工施工（代码量小，未用 Claude Code），运行全在 ccbox 真实执行
+- 环境：Python 3.12.3（ccbox 实测）；仅标准库，无第三方依赖
 
-全书示例共用同一套接入层口径：模型调用只通过环境变量切换端点与模型，代码本身不改。本地运行时指向本地 Ollama 的兼容端点，云端运行时指向公开平台的兼容端点（本书以 OpenRouter 为例）。
+## 文件清单（ccbox 正本）
 
-## 章节与目录对应表
+- README.md、requirements.txt、.gitignore（含 .env）
+- ch01/minimal_loop.py、ch01/run_demos.py
+- ch02/access_layer.py、ch02/mock_server.py、ch02/test_switch.py、ch02/run_real_demo.py
+- runs/ch01/{normal,soldout,stuck_timeout,stuck_no_progress}.log
+- runs/ch02/switch.log、runs/ch02/real-lfm3.log、runs/ch02/ollama-upgrade-20261202.log、runs/probe-20261202.log
 
-| 目录 | 章节 | 主要内容 | 运行入口 |
-|---|---|---|---|
-| `ch01/` | 第 1 章 Agent 是什么：从聊天机器人到能干活的智能体 | 最小 Agent 循环、四种运行场景 | `python3 ch01/run_demos.py --scenario normal`（另有 `soldout` / `stuck_timeout` / `stuck_no_progress`） |
-| `ch02/` | 第 2 章 搭好实验台：双环境与统一接入层 | 统一接入层、mock 后端、双环境切换验证 | `python3 ch02/test_switch.py`；`python3 ch02/run_real_demo.py` |
-| `ch03/` | 第 3 章 提示工程与结构化输出 | JSON Schema、带校验与重试的抽取器 | `python3 ch03/run_extract.py` |
-| `ch04/` | 第 4 章 工具调用与函数注册 | 工具注册表、Agent 循环、工具测试 | `python3 ch04/run_real.py`；`python3 ch04/test_tools.py` |
-| `ch05/` | 第 5 章 Vercel AI SDK：TypeScript 流式 Agent | 流式生成、结构化输出、重试、HTTP 服务 | `cd ch05 && npm install` 后 `npx tsx basic.ts` / `agent.ts` / `case-triage.ts` / `server.ts` |
-| `ch06/` | 第 6 章 LangChain：生态最全的入门路线 | 模型、提示、工具、记忆、检索与中间件 | `python3 ch06/agent_demo.py`（本章用独立环境，见 `ch06/requirements.txt`） |
-| `ch07/` | 第 7 章 LangGraph：把 Agent 画成图 | 状态图、SQLite 检查点与恢复、人工审核中断、多 Agent 监督 | `python3 ch07/research_graph.py`；`checkpoint_resume.py`；`human_review.py`；`supervisor_multi.py` |
-| `ch08/` | 第 8 章 Pydantic AI：类型安全的 Python Agent | 类型化 Agent、委派、Harness 存储、可测试性 | `python3 ch08/typed_agent.py`；`delegation.py`；`testability.py` |
-| `ch09/` | 第 9 章 Claude Agent SDK：编码类 Agent 的同源引擎 | 基础查询、子 Agent 会话、工具与权限 | `python3 ch09/basic_query.py`；`subagent_session.py`；`tools_permissions.py` |
-| `ch10/` | 第 10 章 OpenAI Agents SDK：移交与护栏 | 移交、护栏、会话、追踪、沙箱 | `python3 ch10/basic_agent.py`；`handoffs_demo.py`；`guardrails_demo.py`；`triage_desk.py`（本章用独立环境） |
-| `ch11/` | 第 11 章 MCP：让工具一次编写、处处可用 | MCP 研究服务与三种客户端接法 | 先 `python3 ch11/research_server.py`，再运行 `client_http.py` / `client_raw.py` / `client_pydantic_ai.py` / `client_openai_agents.py`（本章用独立环境） |
-| `ch12/` | 第 12 章 速览与选型：CrewAI、Mastra、LlamaIndex 及其它 | 三个框架的同题速览与选型检查 | `python3 ch12/crew_demo.py`；`python3 ch12/llama_demo.py`；`python3 ch12/misc_check.py`；Mastra 版在 `ch12/mastra/`（本章按框架分独立环境） |
-| `ch13/` | 第 13 章 横向对比：同一项目的六种实现（上） | 同题同判定：LangGraph / Pydantic AI / OpenAI Agents 三种实现 | `python3 ch13/langgraph_impl.py`；`pydantic_ai_impl.py`；`openai_agents_impl.py`（题目与判定在 `task.py`） |
-| `ch14/` | 第 14 章 横向对比：同一项目的六种实现（下） | 同题同判定：LangChain / Claude Agent SDK / Vercel AI SDK 三种实现 | `python3 ch14/langchain_impl.py`；`claude_impl.py`；`npx tsx ch14/vercel_impl.ts`（题目与判定在 `task.py`） |
-| `ch15/` | 第 15 章 评估、观测与安全 | 评估集与评估运行、提示注入演示、语料投毒样例 | `python3 ch15/eval_demo.py`；`injection_demo.py`；`agent.py` |
-| `ch16/` | 第 16 章 部署与上线 | 研究助理服务化封装、冒烟测试、上线检查清单 | `python3 ch16/service.py`；`python3 ch16/smoke_test.py`；清单见 `ch16/DEPLOY_CHECKLIST.md` |
-| `appendix-b/` | 附录 B 小模型能力边界实测 | 五项统一测试（工具调用、结构化抽取、多步计划、来源整理、约束遵循） | `python3 appendix-b/boundary_test.py <model> [base_url]` |
-| `runs/` | 运行记录 | 各章真实运行日志与附录 B 测试结果，按章分目录 | — |
+## 运行留痕索引（2026-12-02，ccbox）
 
-依赖版本以附录 A 的版本锁定表为准：根目录 `requirements.txt` 为根环境的锁定清单，第 5 章与第 12 章 Mastra 目录的 `package.json` / `package-lock.json` 为 TypeScript 侧的锁定清单。
+| 场景 | 退出码 | 关键结果 |
+|---|---|---|
+| ch01 normal | 0 | 订票完成 ORD-0001；steps=4，模拟 tokens=251 |
+| ch01 soldout | 0 | CA1236 售罄后改订 CA1234 完成；steps=5，模拟 tokens=337 |
+| ch01 stuck_timeout | 0（演示器期望达成） | RuntimeError 耗尽 max_steps=8；模拟 tokens=268 |
+| ch01 stuck_no_progress | 0（演示器期望达成） | NoProgressError 第 4 步中断（对比 timeout 的 8 步/268 tokens，本场景 4 步/110 tokens）；练习 1 对照成立 |
+| ch02 switch | 0 | 同一接入层仅改 MODEL_BASE_URL/MODEL_NAME 即在 local-mock 与 cloud-mock 间切换，两例 PASS |
+| ch02 real-lfm3 | 0 | 真实后端往返 PASS：lfm3:1.7b（用户级 Ollama 0.40.19，127.0.0.1:11435）原生结构化 tool_calls、参数合 schema、回喂后答复正确引用 CA1234 并滤除超时段航班；2 步，prompt 650＋completion 426 tokens，总延迟 18.28s（CPU 推理） |
+| ch02 real-cloud-deepseek | 0 | Ollama Cloud 对照往返 PASS（2026-12-02 23:15，git f425897）：deepseek-v4.1-flash 四项判定全过；2 步，prompt 1033＋completion 287 tokens，总延迟 2.55s；答复表格呈现并正确滤除超时段航班 |
+| ch02 real-cloud-gemma | 0 | Ollama Cloud 对照往返 PASS（同上日志）：gemma4:31b（Gemma 4 31B）四项判定全过；2 步，prompt 543＋completion 171 tokens，总延迟 1.43s。在册核查：账户模型清单 25 个，deepseek-v4.1-flash 与 gemma4:31b 均在册 |
 
-## 环境准备
+本地 `runs/` 为上述日志的回拉副本。
 
-- Python 3.12.3（本书最低要求 Python 3.11 以上）
-- Node.js 22（第 5、12、14 章的 TypeScript 示例使用）
-- 本地模型（可选）：Ollama 0.40.19 或更新的稳定版，演示模型 `lfm3:1.7b`
+## 探活结论（runs/probe-20261202.log）
 
-安装根环境依赖：
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-第 6、10、11、12 章使用各自的独立环境（依赖冲突隔离），按各章目录内的 `requirements.txt` 或 `package.json` 单独安装；其余章节共用根环境。
-
-## 配置模型端点
-
-全书示例共用三个环境变量（第 2 章接入层口径）：
-
-| 变量 | 含义 |
-|---|---|
-| `MODEL_BASE_URL` | OpenAI 兼容端点的地址 |
-| `MODEL_NAME` | 模型名 |
-| `MODEL_API_KEY` | 对应平台的 API 钥（只经环境变量提供，不要写进代码或提交进仓库） |
-
-云端运行（OpenRouter）：先在 [OpenRouter](https://openrouter.ai) 注册并创建 API 钥，然后：
-
-```bash
-export MODEL_BASE_URL=https://openrouter.ai/api/v1
-export MODEL_NAME=deepseek/deepseek-chat-v3.1
-export MODEL_API_KEY=<你的 OpenRouter API 钥>
-```
-
-本地运行（Ollama）：
-
-```bash
-ollama pull lfm3:1.7b
-export MODEL_BASE_URL=http://localhost:11434/v1
-export MODEL_NAME=lfm3:1.7b
-export MODEL_API_KEY=ollama
-```
-
-本地端点不校验 API 钥，`MODEL_API_KEY` 填任意占位值即可。两个例外：第 9 章 Claude Agent SDK 的示例使用 Anthropic 形态的变量名（`ANTHROPIC_BASE_URL` / `ANTHROPIC_AUTH_TOKEN` / `ANTHROPIC_MODEL`）；第 12 章的示例使用 `OPENROUTER_API_KEY`。各章目录内的代码注释写明了该章的变量口径。
-
-## 复跑顺序
-
-建议先跑第 2 章的接入层自检（`ch02/test_switch.py` 与 `run_real_demo.py`），确认端点与模型可用后，再按章号顺序推进。第 13 至 16 章的代码依赖前面章节的语料与判定口径，单独抽跑时请把对应目录整体取用，不要只取单个文件。运行现象与 `runs/` 里的记录不一致时，先核对三件事：依赖版本是否与锁定表一致、环境变量是否指向预期的端点与模型、语料文件是否完整。
+- Ollama：系统服务仍 0.22.1（ccbox 无免密 sudo，未动）；2026-12-02 已另装用户级 **0.40.19**（~/ollama-0.40.19/，OLLAMA_HOST=127.0.0.1:11435、独立模型目录），与锁定口径 v0.40.19 一致；**lfm3:1.7b 已拉取**（1.1 GB，Q4_K_M，ID b36a103fe2f8）并完成真实工具调用往返实测 PASS，原阻塞解除。升级留痕 runs/ch02/ollama-upgrade-20261202.log。
+- 舰队网关：http://llm.home.johngai.com:30400 可达，无凭据探活回 401（符合预期）；本轮未用任何凭据、未产生云端调用。

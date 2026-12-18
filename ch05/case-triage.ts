@@ -95,6 +95,9 @@ async function main() {
       console.log(`triage attempt ${attempt} failed validation, retry`);
     }
   }
+  if (!triage) {
+    throw new Error("分流生成未返回结果");
+  }
   console.log("triage:", JSON.stringify(triage.output, null, 2));
   if (triage.output.category !== "质量"
       || triage.output.order_no !== "SO20261201007") {
